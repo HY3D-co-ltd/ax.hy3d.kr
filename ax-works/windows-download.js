@@ -1,19 +1,14 @@
 async function showWindowsRelease() {
   const repository = 'HY3D-co-ltd/ax.hy3d.kr'
   const options = { cache: 'no-store', credentials: 'omit' }
-  const feed = await fetch('/ax-works/updates/windows/x64/poc/latest.yml', options)
-  if (!feed.ok) return
-
-  const version = /^version:\s*(\d+\.\d+\.\d+)\s*$/m.exec(await feed.text())?.[1]
-  if (!version) return
-
-  const tag = 'ax-works-windows-v' + version
   const releases = 'https://github.com/' + repository + '/releases'
-  const response = await fetch('https://api.github.com/repos/' + repository + '/releases/tags/' + tag, options)
+  const response = await fetch('https://api.github.com/repos/' + repository + '/releases/latest', options)
   if (!response.ok) return
 
   const release = await response.json()
-  if (release.tag_name !== tag || release.draft || release.prerelease) return
+  const tag = release.tag_name
+  const version = /^ax-works-windows-v(\d+\.\d+\.\d+)$/.exec(tag)?.[1]
+  if (!version || release.draft || release.prerelease) return
 
   const filename = 'AX-Works-' + version + '-Windows-x64-Setup.exe'
   const files = release.assets.filter(asset => asset.state === 'uploaded').map(asset => asset.name)
