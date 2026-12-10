@@ -1,9 +1,9 @@
-version: 1.4.225
+version: 1.4.227
 files:
-  - url: https://github.com/HY3D-co-ltd/ax.hy3d.kr/releases/download/ax-works-windows-v1.4.225/AX-Works-1.4.225-Windows-x64-Setup.exe
-    sha512: KWrGCp59GBd6jj58c3DoSHp2r0D+vQl4Zju1NPZ4BGX0/IAx0lZs3yLKf99ZsVQ4M64Kl4v2lxESXgFWQZXK4w==
-    size: 471804520
-path: https://github.com/HY3D-co-ltd/ax.hy3d.kr/releases/download/ax-works-windows-v1.4.225/AX-Works-1.4.225-Windows-x64-Setup.exe
-sha512: KWrGCp59GBd6jj58c3DoSHp2r0D+vQl4Zju1NPZ4BGX0/IAx0lZs3yLKf99ZsVQ4M64Kl4v2lxESXgFWQZXK4w==
-releaseDate: '2026-12-06T06:29:17.933Z'
-axPocSignature: 'RW0A5LYY6F15nu4Y4fbXBXBo8b57WaiwjUUi4/FZIjbvMkOwO8sU/erUL+dZk4R7ioT5GVbcRAbx0n4vrIkMCQ=='
+  - url: https://github.com/HY3D-co-ltd/ax.hy3d.kr/releases/download/ax-works-windows-v1.4.227/AX-Works-1.4.227-Windows-x64-Setup.exe
+    sha512: yKb/RVlj5vWzgNAkfu1dgkuA35D6zLVEjFbpV9OMXVjlMWBpBMP5y9pTu4FjvliP7LeTi4w1oZi6zHuWEoVunQ==
+    size: 471818524
+path: https://github.com/HY3D-co-ltd/ax.hy3d.kr/releases/download/ax-works-windows-v1.4.227/AX-Works-1.4.227-Windows-x64-Setup.exe
+sha512: yKb/RVlj5vWzgNAkfu1dgkuA35D6zLVEjFbpV9OMXVjlMWBpBMP5y9pTu4FjvliP7LeTi4w1oZi6zHuWEoVunQ==
+releaseDate: '2026-12-10T09:30:00.091Z'
+axPocSignature: 'Y7dX6avuzk71C73DYKmYZc55GEgvWn5XCzDmhDEtsdWMY3zeg5DG+DN9xp4low3gW0BxSo4utkh6VPyrER2vBQ=='
